@@ -1,0 +1,9 @@
+{
+  "store": "Demo",
+  "orders": [
+    {"id": 1, "customer": {"name": "Alice", "email": "alice@example.com"}, "total": 42.5, "paid": true,  "date": "2026-01-15T10:30:00Z", "tags": ["new", "vip"]},
+    {"id": 2, "customer": {"name": "Bob",   "email": "bob@example.com"},   "total": 8,    "paid": false, "date": "2026-02-01T08:00:00Z", "tags": []},
+    {"id": 3, "customer": {"name": "Chloé", "email": null},                "total": 120.99, "paid": true, "date": "2026-02-11T17:45:00Z", "note": "gift wrap", "tags": ["vip"]}
+  ],
+  "meta": {"generated": "2026-03-01", "count": 3, "site": "https://example.com"}
+}

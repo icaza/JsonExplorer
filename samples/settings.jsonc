@@ -1,0 +1,5 @@
+{
+  /* JSONC sample */
+  "theme": "dark", // trailing comma below
+  "recent": ["a.json", "b.json",],
+}

@@ -1,0 +1,3 @@
+{"ts":"2026-05-01T10:00:00Z","level":"info","msg":"started","pid":4121}
+{"ts":"2026-05-01T10:00:02Z","level":"warn","msg":"slow disk","pid":4121,"ms":1530}
+{"ts":"2026-05-01T10:00:09Z","level":"error","msg":"timeout","pid":4121,"ctx":{"host":"10.0.0.7","retry":3}}

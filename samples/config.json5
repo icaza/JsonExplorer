@@ -1,0 +1,8 @@
+// JSON5 sample: comments, unquoted keys, single quotes, hex, trailing commas
+{
+  name: 'demo',
+  port: 0x1F90,
+  ratio: .5,
+  limits: { max: +10, min: -Infinity, },
+  hosts: ['a.example.com', 'b.example.com',],
+}
