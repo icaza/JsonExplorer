@@ -42,3 +42,13 @@ The file is read once and parsed into a compact in-memory index (no object graph
 create UI objects only for what is on screen. Searches, sorts and analyses stream over the raw bytes and run on
 background threads. Workstation non-concurrent GC with memory conservation, invariant globalization, working-set trim
 after loading. Expect roughly 3 to 4 times the file size in memory. Files up to about 1.9 GB are supported.
+
+![WikiMonitor](captures/0.png)
+
+![WikiMonitor](captures/1.png)
+
+![WikiMonitor](captures/2.png)
+
+![WikiMonitor](captures/3.png)
+
+![WikiMonitor](captures/4.png)
